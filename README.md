@@ -18,5 +18,6 @@ Sog'lom odam o'z qonining bir qismini ixtiyoriy topshiradi. Bu qon kasal yoki ja
 ## ⚠️ Muhim
 Sayt shifokor o'rnini bosmaydi. Qon topshirish mumkinligini faqat shifokor aniqlaydi.
 
+👉 [Saytni ochish](https://azizxolmurodov44-afk.github.io/hayot-qon-donorligi/)
 ## 👤 Muallif
 Aziz Xolmurodov
